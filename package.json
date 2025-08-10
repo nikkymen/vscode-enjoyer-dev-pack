@@ -1,0 +1,31 @@
+{
+  "name": "enjoyer-dev-pack",
+  "publisher": "nikkymen",
+  "displayName": "Enjoyer Development Pack",
+  "description": "Best extensions for development",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nikkymen/vscode-enjoyer-dev-pack"
+  },
+  "version": "0.0.2",
+  "engines": {
+    "vscode": "^1.101.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "preview": true,
+  "icon": "images/logo.png",
+  "extensionPack": [
+    "ms-azuretools.vscode-containers",
+    "ms-vscode-remote.remote-ssh",
+    "mhutchie.git-graph",
+    "maattdd.gitless",
+    "streetsidesoftware.code-spell-checker",
+    "streetsidesoftware.code-spell-checker-russian",
+    "usernamehw.errorlens",
+    "yzhang.markdown-all-in-one",
+    "Gruntfuggly.todo-tree",
+    "alefragnani.Bookmarks"
+  ]
+}
